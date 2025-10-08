@@ -1,0 +1,14 @@
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\bin\Debug\net8.0\ejercicio varios.exe
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\bin\Debug\net8.0\ejercicio varios.deps.json
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\bin\Debug\net8.0\ejercicio varios.runtimeconfig.json
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\bin\Debug\net8.0\ejercicio varios.dll
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\bin\Debug\net8.0\ejercicio varios.pdb
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\obj\Debug\net8.0\ejercicio varios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\obj\Debug\net8.0\ejercicio varios.AssemblyInfoInputs.cache
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\obj\Debug\net8.0\ejercicio varios.AssemblyInfo.cs
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\obj\Debug\net8.0\ejercicio varios.csproj.CoreCompileInputs.cache
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\obj\Debug\net8.0\ejercicio varios.dll
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\obj\Debug\net8.0\refint\ejercicio varios.dll
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\obj\Debug\net8.0\ejercicio varios.pdb
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\obj\Debug\net8.0\ejercicio varios.genruntimeconfig.cache
+C:\Users\laura\OneDrive\Escritorio\ejercicios para git\ejercicio varios\ejercicio varios\obj\Debug\net8.0\ref\ejercicio varios.dll
